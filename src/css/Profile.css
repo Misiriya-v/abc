@@ -1,0 +1,124 @@
+/* ===== Full Page Premium Background ===== */
+.profile-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+
+  /* Eventora Premium Gradient Background */
+  background: linear-gradient(135deg, 
+    #1a0033,   /* deep purple */
+    #2b1055,   /* purple-blue */
+    #0f172a    /* dark navy */
+  );
+}
+
+/* ===== Glass Style Profile Card ===== */
+.profile-card {
+  width: 420px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 35px 30px;
+  border-radius: 18px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+  backdrop-filter: blur(8px);
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.profile-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 30px;
+  color: #1f2937;
+}
+
+/* ===== Success Message ===== */
+.profile-message {
+  color: #22c55e;
+  text-align: center;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+/* ===== Form Fields ===== */
+.profile-card label {
+  font-weight: 600;
+  margin-top: 12px;
+  display: block;
+  color: #374151;
+}
+
+.profile-card input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: border 0.2s ease;
+}
+
+.profile-card input:focus {
+  border-color: #38bdf8;
+  outline: none;
+}
+
+/* ===== Button (Same as MyBookings Blue Button) ===== */
+.profile-btn {
+  width: 100%;
+  padding: 13px;
+  margin-top: 22px;
+  background: linear-gradient(90deg, #38bdf8, #2563eb);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.6);
+}
+
+/* ===== Loading Text ===== */
+.profile-loading {
+  padding: 20px;
+  color: white;
+}
+
+/* 📱 Mobile */
+@media (max-width: 480px) {
+  .profile-card {
+    width: 95%;
+    padding: 25px 20px;
+  }
+
+  .profile-card h2 {
+    font-size: 24px;
+  }
+
+  .profile-card input {
+    font-size: 14px;
+  }
+
+  .profile-btn {
+    font-size: 14px;
+    padding: 11px;
+  }
+}
+
+/* 📱 Tablet */
+@media (max-width: 768px) {
+  .profile-card {
+    width: 85%;
+  }
+}

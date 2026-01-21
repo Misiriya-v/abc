@@ -1,0 +1,119 @@
+/* ===== Animated Premium Background ===== */
+.home-container {
+  height: calc(100vh - 60px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(-45deg, #0f172a, #1e293b, #312e81, #1f2937);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+}
+
+/* Background animation */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===== Glass Card with Fade-in ===== */
+.home-overlay {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 60px 90px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+  animation: fadeIn 1.2s ease;
+  transition: transform 0.3s ease;
+}
+
+.home-overlay:hover {
+  transform: translateY(-6px);
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Title Gradient Text ===== */
+.app-title {
+  font-size: 64px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #38bdf8, #818cf8, #c084fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+/* ===== Welcome Text ===== */
+.welcome-text {
+  font-size: 28px;
+  color: #f8fafc;
+  margin-bottom: 10px;
+}
+
+/* ===== Subtitle ===== */
+.subtitle {
+  font-size: 18px;
+  color: #cbd5e1;
+  margin-bottom: 30px;
+}
+
+/* ===== Premium Button Style (for future use) ===== */
+.premium-btn {
+  padding: 12px 26px;
+  background: linear-gradient(90deg, #38bdf8, #818cf8);
+  color: white;
+  border-radius: 30px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.5);
+  transition: 0.3s ease;
+}
+
+.premium-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 26px rgba(129, 140, 248, 0.7);
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 480px) {
+  .home-overlay {
+    padding: 35px 25px;
+  }
+
+  .app-title {
+    font-size: 36px;
+  }
+
+  .welcome-text {
+    font-size: 20px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+}
+
+/* ===== Tablet ===== */
+@media (max-width: 768px) {
+  .home-overlay {
+    padding: 45px 40px;
+  }
+
+  .app-title {
+    font-size: 48px;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}

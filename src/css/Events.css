@@ -1,0 +1,113 @@
+.events-container {
+  padding: 20px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #312e81);
+}
+
+/* Title */
+.events-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.events-msg {
+  color: #22c55e;
+  font-weight: bold;
+}
+
+/* FILTER BOX */
+.filter-box {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.events-input,
+.events-select {
+  padding: 10px;
+  width: 250px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+/* Seat box */
+.seat-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.seat-input {
+  width: 60px;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* GRID */
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+/* EVENT CARD */
+.event-card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.15);
+  padding: 18px;
+  border-radius: 12px;
+  color: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.event-card h3 {
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+/* BUTTON */
+.book-btn {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  background: linear-gradient(90deg, #38bdf8, #818cf8);
+  border: none;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.book-btn:hover:not(:disabled) {
+  transform: scale(1.03);
+}
+
+.book-btn:disabled {
+  background: gray;
+}
+
+/* No events text */
+.no-events {
+  font-size: 18px;
+  color: #ffffff;
+  margin-top: 20px;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .filter-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .events-input,
+  .events-select {
+    width: 100%;
+  }
+}

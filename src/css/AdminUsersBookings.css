@@ -1,0 +1,57 @@
+/* Page background */
+.admin-users-container {
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #b366ff, #ebd9d9);
+}
+
+/* Page heading */
+.admin-users-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2b0033;
+}
+
+/* User card */
+.user-card {
+  background: #ffffff;
+  margin: 15px auto;
+  padding: 18px;
+  border-radius: 12px;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Booking card */
+.booking-card {
+  background: #f9f9f9;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* Responsive text */
+.user-card h3 {
+  font-size: 18px;
+}
+
+.booking-card p {
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .user-card {
+    padding: 14px;
+  }
+
+  .user-card h3 {
+    font-size: 16px;
+  }
+
+  .booking-card p {
+    font-size: 13px;
+  }
+}

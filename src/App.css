@@ -1,0 +1,24 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Make body full height ===== */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #0f172a; /* fallback dark */
+}
+
+/* ===== Global Responsive Layout Wrapper ===== */
+.app-wrapper {
+  max-width: 1200px;   /* Content width on large screens */
+  margin: 0 auto;      /* Center content */
+  padding: 0 20px;     /* Side padding for small screens */
+}
+
+/* ===== Ensure pages don’t overflow horizontally ===== */
+#root {
+  overflow-x: hidden;
+}

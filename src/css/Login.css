@@ -1,0 +1,116 @@
+/* ===== Full Page Premium Background ===== */
+.login-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+
+  /* Eventora Premium Gradient Background */
+  background: linear-gradient(135deg,
+    #1a0033,   /* deep purple */
+    #2b1055,   /* purple-blue */
+    #0f172a    /* dark navy */
+  );
+}
+
+/* ===== Glass Style Login Card ===== */
+.login-card {
+  width: 380px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 35px 30px;
+  border-radius: 18px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  backdrop-filter: blur(6px);
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Login Heading ===== */
+.login-title {
+  color: #1f2937;
+  font-size: 28px;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+}
+
+/* ===== Input Fields ===== */
+.login-input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  transition: border 0.2s ease;
+}
+
+.login-input:focus {
+  border-color: #38bdf8;
+}
+
+/* ===== Button (Same as MyBookings Blue Gradient) ===== */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 14px;
+  background: linear-gradient(90deg, #38bdf8, #2563eb);
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.6);
+}
+
+/* ===== Error Message ===== */
+.login-msg {
+  color: #ef4444;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+/* ===== Register Link ===== */
+.reg-link {
+  margin-top: 12px;
+}
+
+/* 📱 Mobile */
+@media (max-width: 480px) {
+  .login-card {
+    width: 95%;
+    padding: 25px 20px;
+  }
+
+  .login-title {
+    font-size: 24px;
+  }
+
+  .login-input {
+    font-size: 14px;
+  }
+
+  .login-btn {
+    font-size: 14px;
+  }
+}
+
+/* 📱 Tablet */
+@media (max-width: 768px) {
+  .login-card {
+    width: 85%;
+  }
+}
